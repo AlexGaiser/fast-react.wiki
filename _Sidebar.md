@@ -1,0 +1,1 @@
+[Setting Up Project For Development](https://github.com/AlexGaiser/fast-react/wiki/Setting-up-for-Development)
